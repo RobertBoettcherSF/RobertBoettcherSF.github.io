@@ -2,7 +2,7 @@
 
 **Robert Boettcher** (Sternenfisch / [RobertBoettcherSF](https://github.com/RobertBoettcherSF))
 
-Public project status for this site. Figures were checked against the public GitHub account on **2026-11-05**. Dated notes are in [Sternenfisch-Diary](https://github.com/RobertBoettcherSF/Sternenfisch-Diary), public as of **2026-11-06**.
+Public project status for this site. Figures were last checked against the public GitHub account on **2026-11-29**; figures from an earlier check carry their own date. Dated notes are in [Sternenfisch-Diary](https://github.com/RobertBoettcherSF/Sternenfisch-Diary), public as of **2026-11-06**.
 
 **LLM usage disclosure:** AI assistance was used for these projects. Where a repository names the assistant, that credit is repeated in the entry.
 
